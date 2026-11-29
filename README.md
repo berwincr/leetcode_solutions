@@ -574,6 +574,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0128-longest-consecutive-sequence](https://github.com/berwincr/leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
 | [1254-number-of-closed-islands](https://github.com/berwincr/leetcode_solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/berwincr/leetcode_solutions/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/berwincr/leetcode_solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Design
 |  |
 | ------- |
@@ -618,4 +619,8 @@ This repository contains my solutions to various LeetCode problems that I solve 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/berwincr/leetcode_solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/berwincr/leetcode_solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
