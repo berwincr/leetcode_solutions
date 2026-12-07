@@ -52,6 +52,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0008-string-to-integer-atoi](https://github.com/berwincr/leetcode_solutions/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/berwincr/leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/berwincr/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/berwincr/leetcode_solutions/tree/master/0067-add-binary) |
 | [0171-excel-sheet-column-number](https://github.com/berwincr/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/berwincr/leetcode_solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -247,6 +248,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/berwincr/leetcode_solutions/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/berwincr/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/berwincr/leetcode_solutions/tree/master/0060-permutation-sequence) |
 | [0067-add-binary](https://github.com/berwincr/leetcode_solutions/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/berwincr/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -310,6 +312,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/berwincr/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/berwincr/leetcode_solutions/tree/master/0067-add-binary) |
 | [1441-build-an-array-with-stack-operations](https://github.com/berwincr/leetcode_solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
