@@ -161,6 +161,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [3411-maximum-subarray-with-equal-products](https://github.com/berwincr/leetcode_solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/berwincr/leetcode_solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/berwincr/leetcode_solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berwincr/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/berwincr/leetcode_solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/berwincr/leetcode_solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/berwincr/leetcode_solutions/tree/master/3903-smallest-stable-index-i) |
@@ -215,6 +216,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [2089-find-target-indices-after-sorting-array](https://github.com/berwincr/leetcode_solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/berwincr/leetcode_solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/berwincr/leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berwincr/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -275,6 +277,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [3360-stone-removal-game](https://github.com/berwincr/leetcode_solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/berwincr/leetcode_solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/berwincr/leetcode_solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berwincr/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/berwincr/leetcode_solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/berwincr/leetcode_solutions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Counting Sort
@@ -379,6 +382,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/berwincr/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/berwincr/leetcode_solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/berwincr/leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berwincr/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Database
 |  |
 | ------- |
