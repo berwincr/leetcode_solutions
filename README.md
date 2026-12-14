@@ -99,6 +99,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0018-4sum](https://github.com/berwincr/leetcode_solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/berwincr/leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/berwincr/leetcode_solutions/tree/master/0027-remove-element) |
+| [0054-spiral-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/berwincr/leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/berwincr/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/berwincr/leetcode_solutions/tree/master/0088-merge-sorted-array) |
@@ -333,6 +334,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/berwincr/leetcode_solutions/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/berwincr/leetcode_solutions/tree/master/0067-add-binary) |
 | [1441-build-an-array-with-stack-operations](https://github.com/berwincr/leetcode_solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/berwincr/leetcode_solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -346,6 +348,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [1254-number-of-closed-islands](https://github.com/berwincr/leetcode_solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/berwincr/leetcode_solutions/tree/master/1267-count-servers-that-communicate) |
 | [2965-find-missing-and-repeated-values](https://github.com/berwincr/leetcode_solutions/tree/master/2965-find-missing-and-repeated-values) |
