@@ -99,6 +99,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0018-4sum](https://github.com/berwincr/leetcode_solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/berwincr/leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/berwincr/leetcode_solutions/tree/master/0027-remove-element) |
+| [0048-rotate-image](https://github.com/berwincr/leetcode_solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/berwincr/leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/berwincr/leetcode_solutions/tree/master/0075-sort-colors) |
@@ -274,6 +275,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | ------- |
 | [0029-divide-two-integers](https://github.com/berwincr/leetcode_solutions/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/berwincr/leetcode_solutions/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/berwincr/leetcode_solutions/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/berwincr/leetcode_solutions/tree/master/0060-permutation-sequence) |
 | [0067-add-binary](https://github.com/berwincr/leetcode_solutions/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/berwincr/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -355,6 +357,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/berwincr/leetcode_solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [1254-number-of-closed-islands](https://github.com/berwincr/leetcode_solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/berwincr/leetcode_solutions/tree/master/1267-count-servers-that-communicate) |
