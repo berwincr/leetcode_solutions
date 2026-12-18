@@ -101,6 +101,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0027-remove-element](https://github.com/berwincr/leetcode_solutions/tree/master/0027-remove-element) |
 | [0054-spiral-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/berwincr/leetcode_solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/berwincr/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/berwincr/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/berwincr/leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/berwincr/leetcode_solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -202,6 +203,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0016-3sum-closest](https://github.com/berwincr/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/berwincr/leetcode_solutions/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/berwincr/leetcode_solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/berwincr/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/berwincr/leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/berwincr/leetcode_solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/berwincr/leetcode_solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -235,6 +237,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0027-remove-element](https://github.com/berwincr/leetcode_solutions/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/berwincr/leetcode_solutions/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/berwincr/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/berwincr/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/berwincr/leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/berwincr/leetcode_solutions/tree/master/0141-linked-list-cycle) |
@@ -348,6 +351,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/berwincr/leetcode_solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/berwincr/leetcode_solutions/tree/master/0075-sort-colors) |
 ## Matrix
 |  |
 | ------- |
@@ -697,4 +701,8 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | ------- |
 | [0547-number-of-provinces](https://github.com/berwincr/leetcode_solutions/tree/master/0547-number-of-provinces) |
 | [2076-process-restricted-friend-requests](https://github.com/berwincr/leetcode_solutions/tree/master/2076-process-restricted-friend-requests) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/berwincr/leetcode_solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
