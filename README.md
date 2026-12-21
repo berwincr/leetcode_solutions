@@ -144,6 +144,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0875-koko-eating-bananas](https://github.com/berwincr/leetcode_solutions/tree/master/0875-koko-eating-bananas) |
 | [0930-binary-subarrays-with-sum](https://github.com/berwincr/leetcode_solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/berwincr/leetcode_solutions/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/berwincr/leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/berwincr/leetcode_solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/berwincr/leetcode_solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1207-unique-number-of-occurrences](https://github.com/berwincr/leetcode_solutions/tree/master/1207-unique-number-of-occurrences) |
@@ -372,6 +373,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0054-spiral-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/berwincr/leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/berwincr/leetcode_solutions/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/berwincr/leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/berwincr/leetcode_solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/berwincr/leetcode_solutions/tree/master/1267-count-servers-that-communicate) |
 | [2965-find-missing-and-repeated-values](https://github.com/berwincr/leetcode_solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -586,6 +588,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0662-maximum-width-of-binary-tree](https://github.com/berwincr/leetcode_solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/berwincr/leetcode_solutions/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/berwincr/leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/berwincr/leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/berwincr/leetcode_solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/berwincr/leetcode_solutions/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
