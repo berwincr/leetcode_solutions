@@ -44,6 +44,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [1679-max-number-of-k-sum-pairs](https://github.com/berwincr/leetcode_solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2206-divide-array-into-equal-pairs](https://github.com/berwincr/leetcode_solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/berwincr/leetcode_solutions/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2262-total-appeal-of-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/berwincr/leetcode_solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/berwincr/leetcode_solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/berwincr/leetcode_solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -78,6 +79,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/berwincr/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/berwincr/leetcode_solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/berwincr/leetcode_solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/berwincr/leetcode_solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -483,6 +485,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0392-is-subsequence](https://github.com/berwincr/leetcode_solutions/tree/master/0392-is-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/berwincr/leetcode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/berwincr/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/berwincr/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
