@@ -303,6 +303,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0171-excel-sheet-column-number](https://github.com/berwincr/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/berwincr/leetcode_solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/berwincr/leetcode_solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/berwincr/leetcode_solutions/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/berwincr/leetcode_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0728-self-dividing-numbers](https://github.com/berwincr/leetcode_solutions/tree/master/0728-self-dividing-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/berwincr/leetcode_solutions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -760,4 +761,8 @@ This repository contains my solutions to various LeetCode problems that I solve 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/berwincr/leetcode_solutions/tree/master/0493-reverse-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/berwincr/leetcode_solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
