@@ -141,6 +141,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0485-max-consecutive-ones](https://github.com/berwincr/leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/berwincr/leetcode_solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/berwincr/leetcode_solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/berwincr/leetcode_solutions/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/berwincr/leetcode_solutions/tree/master/0621-task-scheduler) |
 | [0645-set-mismatch](https://github.com/berwincr/leetcode_solutions/tree/master/0645-set-mismatch) |
@@ -385,6 +386,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0054-spiral-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0130-surrounded-regions](https://github.com/berwincr/leetcode_solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/berwincr/leetcode_solutions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/berwincr/leetcode_solutions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/berwincr/leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/berwincr/leetcode_solutions/tree/master/1020-number-of-enclaves) |
@@ -486,6 +488,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0124-binary-tree-maximum-path-sum](https://github.com/berwincr/leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/berwincr/leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/berwincr/leetcode_solutions/tree/master/0392-is-subsequence) |
+| [0542-01-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0542-01-matrix) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/berwincr/leetcode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/berwincr/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
@@ -605,6 +608,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0199-binary-tree-right-side-view](https://github.com/berwincr/leetcode_solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/berwincr/leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/berwincr/leetcode_solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0542-01-matrix](https://github.com/berwincr/leetcode_solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/berwincr/leetcode_solutions/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/berwincr/leetcode_solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/berwincr/leetcode_solutions/tree/master/0662-maximum-width-of-binary-tree) |
