@@ -86,6 +86,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [3331-find-subtree-sizes-after-changes](https://github.com/berwincr/leetcode_solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/berwincr/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/berwincr/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/berwincr/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -322,6 +323,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berwincr/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/berwincr/leetcode_solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/berwincr/leetcode_solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/berwincr/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
@@ -378,6 +380,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [2390-removing-stars-from-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/berwincr/leetcode_solutions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/berwincr/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/berwincr/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
