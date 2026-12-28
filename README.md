@@ -195,6 +195,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [3875-construct-uniform-parity-array-i](https://github.com/berwincr/leetcode_solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/berwincr/leetcode_solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/berwincr/leetcode_solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/berwincr/leetcode_solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
@@ -343,6 +344,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [2256-minimum-average-difference](https://github.com/berwincr/leetcode_solutions/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/berwincr/leetcode_solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/berwincr/leetcode_solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/berwincr/leetcode_solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
