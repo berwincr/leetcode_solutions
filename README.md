@@ -16,6 +16,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0001-two-sum](https://github.com/berwincr/leetcode_solutions/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/berwincr/leetcode_solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/berwincr/leetcode_solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/berwincr/leetcode_solutions/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/berwincr/leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/berwincr/leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/berwincr/leetcode_solutions/tree/master/0146-lru-cache) |
@@ -59,6 +60,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/berwincr/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/berwincr/leetcode_solutions/tree/master/0067-add-binary) |
+| [0127-word-ladder](https://github.com/berwincr/leetcode_solutions/tree/master/0127-word-ladder) |
 | [0171-excel-sheet-column-number](https://github.com/berwincr/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/berwincr/leetcode_solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0345-reverse-vowels-of-a-string](https://github.com/berwincr/leetcode_solutions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -619,6 +621,7 @@ This repository contains my solutions to various LeetCode problems that I solve 
 | [0104-maximum-depth-of-binary-tree](https://github.com/berwincr/leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/berwincr/leetcode_solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/berwincr/leetcode_solutions/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/berwincr/leetcode_solutions/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/berwincr/leetcode_solutions/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/berwincr/leetcode_solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/berwincr/leetcode_solutions/tree/master/0200-number-of-islands) |
@@ -824,4 +827,8 @@ This repository contains my solutions to various LeetCode problems that I solve 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/berwincr/leetcode_solutions/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/berwincr/leetcode_solutions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
